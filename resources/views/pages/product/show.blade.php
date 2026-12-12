@@ -54,29 +54,31 @@
                     <td>{{ $item->desc_product }}</td>
 
                     <td>
-                        {{-- TOMBOL DETAIL --}}
-                        <button type="button"
-                            class="btn btn-info text-white"
-                            data-bs-toggle="modal"
-                            data-bs-target="#detailModal{{ $item->id }}">
-                            Detail
-                        </button>
-
+                        
                         {{-- TOMBOL DELETE --}}
                         <button type="button"
-                            class="btn btn-danger"
-                            data-bs-toggle="modal"
-                            data-bs-target="#deleteModal{{ $item->id }}">
-                            Delete
-                        </button>
+                        class="btn btn-danger"
+                        data-bs-toggle="modal"
+                        data-bs-target="#deleteModal{{ $item->id }}">
+                        Delete
+                    </button>
+                    
+                    {{-- TOMBOL EDIT --}}
+                    <button type="button"
+                    class="btn btn-warning"
+                    data-bs-toggle="modal"
+                    data-bs-target="#editModal{{ $item->id }}">
+                    Edit
+                </button>
 
-                        {{-- TOMBOL EDIT --}}
-                        <button type="button"
-                            class="btn btn-warning"
-                            data-bs-toggle="modal"
-                            data-bs-target="#editModal{{ $item->id }}">
-                            Edit
-                        </button>
+                {{-- TOMBOL DETAIL --}}
+                <button type="button"
+                    class="btn btn-info text-white"
+                    data-bs-toggle="modal"
+                    data-bs-target="#detailModal{{ $item->id }}">
+                    Detail
+                </button>
+                
                     </td>
                 </tr>
 
